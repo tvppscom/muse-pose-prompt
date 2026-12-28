@@ -54,6 +54,7 @@ python3 scripts/posebuild.py --character "纲手，五代火影时期，浅金�
 服装 C08 outfit-1 / C09 outfit-2 / C10 outfit-3 / C11 outfit-4 / C12 outfit-bikini-red / C13 outfit-bikini-pink / C14 outfit-bikini-red-2 / C15 bikini-white（用户满意款白色比基尼）/ C16 bikini-red大红 / C17 bikini-pink粉红 / C18 bikini-black黑 / C19 bikini-purple紫
 发型 C20 hairstyles；风格 C21 styles
 人物设定图（images/characters/，生成时作脸部参考）C22 纲手 tsunade.jpg / C23 雏田 hinata.jpg / C24 小樱 sakura.jpg / C25 井野 ino.webp / C26 天天 tenten.jpg / C27 手鞠 temari.jpg / C28 小南 konan.jpg / C29 照美冥 mei.jpg / C30 萨姆伊 samui.webp / C31 美琴 mikoto.webp / C32 辉夜 kaguya.webp / C33 玖辛奈 kushina.jpg / C34 红 kurenai.jpg / C35 静音 shizune.jpg / C36 紫苑 shion.png / C37 叶仓 pakura.jpg / C38 由木人 yugito.png / C39 黑土 kurotsuchi.png / C40 萨拉 sara.jpg / C41 风花小雪 koyuki.webp
+姿势新增 C42 pose-8-chair（椅子坐姿9种）/ C43 pose-9-stretch（拉伸9种）
 
 ## 人物设定图规则（2026-12-28）
 - 画已知动漫人物必须带其动画设定图作参考（C22-C41），命令工具照长相/发型/身材画；只靠文字描述会画成不像的陌生人（萨姆伊、辉夜实测）。
@@ -64,3 +65,12 @@ python3 scripts/posebuild.py --character "纲手，五代火影时期，浅金�
 
 ## 交图前自检（2026-12-28 用户要求）
 交图前自己先看：脸像不像设定图、衣服是不是上下分开、脚是否可见、手脚有无明显错误、尺寸竖版统一。不合格自己重画；多次仍不像就明说工具画不准，不糊弄交图。
+
+## 默认尺寸与背景（2026-12-28 用户定）
+用户没说明尺寸时，默认用其满意图尺寸 1152x2048（竖版）；没说明背景时，默认纯色背景（用户原定纯黑，见下实测调整）。
+实测过程（2026-12-28，纲手C15站立）：①带设定图+C15参考、指定1152x2048、纯黑背景→拦；②深灰室内+指定尺寸→拦；③海滩图改背景为纯黑（编辑）→拦；④不带参考图、不指定尺寸、纯黑色背景→拦；⑤不带参考图、不指定尺寸、纯色淡蓝色背景→成功，且自动输出1152x2048。结论：纯黑/深色纯背景+泳装全身基本被拦；纯色浅色背景（淡蓝）可过；不指定尺寸时竖版全身常自动1152x2048。以后默认纯色浅色背景（如淡蓝），用户明确要纯黑时先说明大概率被拦。
+
+## 椅子坐姿9种+拉伸9种（2026-12-28 新增，借鉴X帖概念、模板自己写、参考图自己生成）
+椅子坐姿（参考图 C42 pose-8-chair）：chair-upright 端坐 / chair-crossed 翘腿 / chair-side 侧坐椅 / chair-lean-back 靠背抱胸 / chair-lean-forward 前倾撑膝 / chair-one-knee 一脚踩椅面 / chair-legs-crossed-ankle 脚踝交叉 / chair-armrest 扶手托腮 / chair-backwards 反坐椅。
+拉伸姿势（参考图 C43 pose-9-stretch）：stretch-neck 拉脖子 / stretch-shoulder 拉肩 / stretch-arm-overhead 举臂伸展 / stretch-side-bend 侧弯 / stretch-forward-fold 前屈摸脚尖 / stretch-quad 拉大腿前侧 / stretch-calf 弓步拉小腿 / stretch-seated-forward 坐地前屈 / stretch-butterfly 蝴蝶坐。
+参考图：雏田瑜伽服、纯色淡蓝背景、1152x2048、火影TV风，自检9格齐全脚可见。
