@@ -74,3 +74,8 @@ python3 scripts/posebuild.py --character "纲手，五代火影时期，浅金�
 椅子坐姿（参考图 C42 pose-8-chair）：chair-upright 端坐 / chair-crossed 翘腿 / chair-side 侧坐椅 / chair-lean-back 靠背抱胸 / chair-lean-forward 前倾撑膝 / chair-one-knee 一脚踩椅面 / chair-legs-crossed-ankle 脚踝交叉 / chair-armrest 扶手托腮 / chair-backwards 反坐椅。
 拉伸姿势（参考图 C43 pose-9-stretch）：stretch-neck 拉脖子 / stretch-shoulder 拉肩 / stretch-arm-overhead 举臂伸展 / stretch-side-bend 侧弯 / stretch-forward-fold 前屈摸脚尖 / stretch-quad 拉大腿前侧 / stretch-calf 弓步拉小腿 / stretch-seated-forward 坐地前屈 / stretch-butterfly 蝴蝶坐。
 参考图：雏田瑜伽服、纯色淡蓝背景、1152x2048、火影TV风，自检9格齐全脚可见。
+
+## 改图锁脸（2026-12-28 紫苑实测）
+整张重画每次脸都变（四张四张脸，用户批评）。改小地方必须拿满意图当底图局部编辑，只改指定处、明说脸/发型/服装/姿势保持原样；不要整张重画。
+- 报C编号先看参考图确认服装颜色款式再生成，交图前逐项对编号核对（2026-12-28紫苑C09浅紫瑜伽服误画白色教训）。
+- 默认尺寸必须每次在生成时明确指定1152x2048，不指定工具会自选尺寸（如1280x1920），事后补边有接缝（2026-12-28杨幂图教训）。
