@@ -46,36 +46,34 @@ python3 scripts/posebuild.py --character "纲手，五代火影时期，浅金�
 - 服装模板扩充到 49 种（2026-12-28 用户要求）。
 - 姿势55种、画风10种（2026-12-28）；姿势/服装/发型/画风全部配参考图存 images/（女性人物为雏田），共13张网格图。
 
-## 编号体系（2026-12-28 定，用户指令简写）
-用户说「技能编号 + C编号 + 人物名」即按表查文件生成，不凭记忆猜。
-技能：01 tvpps-ops（未公开）/ 02 seo-content（未公开）/ 03 vps-deal-review（未公开）/ 04 traffic-growth（未公开）/ 05 site-analytics（未公开）/ 06 pose-prompt https://github.com/tvppscom/muse-pose-prompt / 07 image-gen-guide https://github.com/tvppscom/muse-image-gen-guide / 08 x-reader https://github.com/tvppscom/muse-x-reader / 09 site-checker https://github.com/tvppscom/muse-site-checker / 10 rss-reader https://github.com/tvppscom/muse-rss-reader / 11 domain-checker https://github.com/tvppscom/muse-domain-checker / 12 page-reader https://github.com/tvppscom/muse-page-reader / 13 price-watch https://github.com/tvppscom/muse-price-watch / 14 rank-checker https://github.com/tvppscom/muse-rank-checker / 15 image-shrink https://github.com/tvppscom/muse-image-shrink
-参考图（文件在 pose-prompt/images/）：
-姿势 C01 pose-1-standing / C02 pose-2-float-sit / C03 pose-3-action / C04 pose-4-dynamic / C05 pose-5-extra / C06 pose-6-daily / C07 pose-7-action
-服装 C08 outfit-1 / C09 outfit-2 / C10 outfit-3 / C11 outfit-4 / C12 outfit-bikini-red / C13 outfit-bikini-pink / C14 outfit-bikini-red-2 / C15 bikini-white（用户满意款白色比基尼）/ C16 bikini-red大红 / C17 bikini-pink粉红 / C18 bikini-black黑 / C19 bikini-purple紫
-发型 C20 hairstyles；风格 C21 styles
-人物设定图（images/characters/，生成时作脸部参考）C22 纲手 tsunade.jpg / C23 雏田 hinata.jpg / C24 小樱 sakura.jpg / C25 井野 ino.webp / C26 天天 tenten.jpg / C27 手鞠 temari.jpg / C28 小南 konan.jpg / C29 照美冥 mei.jpg / C30 萨姆伊 samui.webp / C31 美琴 mikoto.webp / C32 辉夜 kaguya.webp / C33 玖辛奈 kushina.jpg / C34 红 kurenai.jpg / C35 静音 shizune.jpg / C36 紫苑 shion.png / C37 叶仓 pakura.jpg / C38 由木人 yugito.png / C39 黑土 kurotsuchi.png / C40 萨拉 sara.jpg / C41 风花小雪 koyuki.webp
-姿势新增 C42 pose-8-chair（椅子坐姿9种）/ C43 pose-9-stretch（拉伸9种）
+## 编号体系（2026-12-28 改版：拼音首字母编号，替代旧C编号）
+用户可直接说人话（人物+服装+姿势），也可报新编号；按索引查单图文件生成，不凭记忆猜，不再用网格大图当参考（大图只作源图保留）。
+- 编号规则：类型拼音首字母+序号，同类型从01顺序排。姿势图 zs01–zs73 / 服装 fz01–fz57 / 发型 fx01–fx07 / 风格 fg01–fg10 / 人物 rw01–rw60。
+- 单图位置：pose-prompt/images/refs/<类型>/，文件名「编号-中文名.webp」；总索引 pose-prompt/images/refs/INDEX.md，机器可读 index.json；拆图脚本 pose-prompt/scripts/build_refs.py。
+- 人物每人3张、连续3个号（顺序：纲手rw01-03 雏田04-06 小樱07-09 井野10-12 天天13-15 手鞠16-18 小南19-21 照美冥22-24 萨姆伊25-27 美琴28-30 辉夜31-33 玖辛奈34-36 红37-39 静音40-42 紫苑43-45 叶仓46-48 由木人49-51 黑土52-54 萨拉55-57 风花小雪58-60），每人依次为全身/面部/上身细节。美琴rw28为原mikoto.webp原文件（用户确认像，勿换）。风花小雪源图只有半身，rw58为半身图、缺全身身材参考，生成全身图时先说明此缺口。
+- 旧C编号→新编号对照（过渡用，完整表在INDEX.md）：C01→zs01-08，C02→zs09-16，C03→zs17-24，C04→zs25-30，C05→zs31-32，C06→zs33-42，C07→zs43-55，C42→zs56-64（椅子），C43→zs65-73（拉伸）；C08→fz01-12，C09→fz13-24，C10→fz25-37，C11→fz38-49，C12→fz50，C13→fz51，C14→fz52，C15→fz53（白色比基尼满意款），C16→fz54，C17→fz55，C18→fz56，C19→fz57；C20→fx01-07；C21→fg01-10；C22–C41→rw01–rw60（每人3张）。
 
-## 人物设定图规则（2026-12-28）
-- 画已知动漫人物必须带其动画设定图作参考（C22-C41），命令工具照长相/发型/身材画；只靠文字描述会画成不像的陌生人（萨姆伊、辉夜实测）。
-- 服装同理带参考图（如 C15），命令只换人物/姿势/颜色。
+## 人物/服装/姿势参考图规则（2026-12-28 改版）
+- 画已知动漫人物必须同时带该角色3张rw参考（全身管身材、面部管长相、上身细节管发型配饰），命令工具照长相/发型/身材画；只靠文字描述会画成不像的陌生人（萨姆伊、辉夜实测）。
+- 服装带对应fz单张参考、姿势带对应zs单张参考、发型/风格需要时带fx/fg单张；命令只换指定项，其余照参考图。报编号先看单图确认颜色款式再生成（紫苑浅紫瑜伽服误画白色教训，现为fz24）。
+
+## 生成前复述+交图前自检（选项4，2026-12-28 用户定）
+- 生成前先用一句话复述「人物+服装+姿势+背景+尺寸」（含所用编号），等用户确认没理解错再生成；用户已明确说直接生成的除外。
+- 画完先自己看：脸像不像面部参考、衣服款式颜色对不对、姿势对不对、脚是否可见、手脚有无明显错误、四边边缘有没有把手/脚/头发切掉（2026-12-28纲手右手被左边缘切掉漏检教训）、尺寸竖版统一。对不上不交图：自己重画，或多次仍不像就明说工具画不准，不糊弄交图。
 
 ## 连体变分体办法（2026-12-28 实测）
-只写「比基尼」常画成连体；直接写「分体/两件式」易被拦。稳妥说法：「白色泳装，上下分开的两件」+ 带满意款参考图（C15）。换色同理：带 C15 参考、只换颜色。
-
-## 交图前自检（2026-12-28 用户要求）
-交图前自己先看：脸像不像设定图、衣服是不是上下分开、脚是否可见、手脚有无明显错误、尺寸竖版统一。不合格自己重画；多次仍不像就明说工具画不准，不糊弄交图。
+只写「比基尼」常画成连体；直接写「分体/两件式」易被拦。稳妥说法：「白色泳装，上下分开的两件」+ 带满意款参考图（fz53）。换色同理：带 fz53 参考、只换颜色。
 
 ## 默认尺寸与背景（2026-12-28 用户定）
 用户没说明尺寸时，默认用其满意图尺寸 1152x2048（竖版）；没说明背景时，默认纯色背景（用户原定纯黑，见下实测调整）。
-实测过程（2026-12-28，纲手C15站立）：①带设定图+C15参考、指定1152x2048、纯黑背景→拦；②深灰室内+指定尺寸→拦；③海滩图改背景为纯黑（编辑）→拦；④不带参考图、不指定尺寸、纯黑色背景→拦；⑤不带参考图、不指定尺寸、纯色淡蓝色背景→成功，且自动输出1152x2048。结论：纯黑/深色纯背景+泳装全身基本被拦；纯色浅色背景（淡蓝）可过；不指定尺寸时竖版全身常自动1152x2048。以后默认纯色浅色背景（如淡蓝），用户明确要纯黑时先说明大概率被拦。
+实测过程（2026-12-28，纲手fz53（旧C15）站立）：①带设定图+fz53参考、指定1152x2048、纯黑背景→拦；②深灰室内+指定尺寸→拦；③海滩图改背景为纯黑（编辑）→拦；④不带参考图、不指定尺寸、纯黑色背景→拦；⑤不带参考图、不指定尺寸、纯色淡蓝色背景→成功，且自动输出1152x2048。结论：纯黑/深色纯背景+泳装全身基本被拦；纯色浅色背景（淡蓝）可过；不指定尺寸时竖版全身常自动1152x2048。以后默认纯色浅色背景（如淡蓝），用户明确要纯黑时先说明大概率被拦。
 
 ## 椅子坐姿9种+拉伸9种（2026-12-28 新增，借鉴X帖概念、模板自己写、参考图自己生成）
-椅子坐姿（参考图 C42 pose-8-chair）：chair-upright 端坐 / chair-crossed 翘腿 / chair-side 侧坐椅 / chair-lean-back 靠背抱胸 / chair-lean-forward 前倾撑膝 / chair-one-knee 一脚踩椅面 / chair-legs-crossed-ankle 脚踝交叉 / chair-armrest 扶手托腮 / chair-backwards 反坐椅。
-拉伸姿势（参考图 C43 pose-9-stretch）：stretch-neck 拉脖子 / stretch-shoulder 拉肩 / stretch-arm-overhead 举臂伸展 / stretch-side-bend 侧弯 / stretch-forward-fold 前屈摸脚尖 / stretch-quad 拉大腿前侧 / stretch-calf 弓步拉小腿 / stretch-seated-forward 坐地前屈 / stretch-butterfly 蝴蝶坐。
+椅子坐姿（参考图 zs56–zs64，源图 pose-8-chair）：chair-upright 端坐 / chair-crossed 翘腿 / chair-side 侧坐椅 / chair-lean-back 靠背抱胸 / chair-lean-forward 前倾撑膝 / chair-one-knee 一脚踩椅面 / chair-legs-crossed-ankle 脚踝交叉 / chair-armrest 扶手托腮 / chair-backwards 反坐椅。
+拉伸姿势（参考图 zs65–zs73，源图 pose-9-stretch）：stretch-neck 拉脖子 / stretch-shoulder 拉肩 / stretch-arm-overhead 举臂伸展 / stretch-side-bend 侧弯 / stretch-forward-fold 前屈摸脚尖 / stretch-quad 拉大腿前侧 / stretch-calf 弓步拉小腿 / stretch-seated-forward 坐地前屈 / stretch-butterfly 蝴蝶坐。
 参考图：雏田瑜伽服、纯色淡蓝背景、1152x2048、火影TV风，自检9格齐全脚可见。
 
 ## 改图锁脸（2026-12-28 紫苑实测）
 整张重画每次脸都变（四张四张脸，用户批评）。改小地方必须拿满意图当底图局部编辑，只改指定处、明说脸/发型/服装/姿势保持原样；不要整张重画。
-- 报C编号先看参考图确认服装颜色款式再生成，交图前逐项对编号核对（2026-12-28紫苑C09浅紫瑜伽服误画白色教训）。
+- 报编号先看单图确认服装颜色款式再生成，交图前逐项对编号核对（2026-12-28紫苑浅紫瑜伽服误画白色教训，现编号fz24）。
 - 默认尺寸必须每次在生成时明确指定1152x2048，不指定工具会自选尺寸（如1280x1920），事后补边有接缝（2026-12-28杨幂图教训）。

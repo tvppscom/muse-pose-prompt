@@ -1,0 +1,2072 @@
+[
+  {
+    "id": "zs01",
+    "name": "正面站立双手垂下",
+    "type": "姿势图",
+    "path": "refs/zs/zs01-正面站立双手垂下.webp",
+    "source": "pose-1-standing.webp",
+    "cell": "第1行第1列",
+    "old": "C01",
+    "note": ""
+  },
+  {
+    "id": "zs02",
+    "name": "双手在两侧准备动作",
+    "type": "姿势图",
+    "path": "refs/zs/zs02-双手在两侧准备动作.webp",
+    "source": "pose-1-standing.webp",
+    "cell": "第1行第2列",
+    "old": "C01",
+    "note": ""
+  },
+  {
+    "id": "zs03",
+    "name": "侧面回头",
+    "type": "姿势图",
+    "path": "refs/zs/zs03-侧面回头.webp",
+    "source": "pose-1-standing.webp",
+    "cell": "第1行第3列",
+    "old": "C01",
+    "note": ""
+  },
+  {
+    "id": "zs04",
+    "name": "双臂向两侧张开",
+    "type": "姿势图",
+    "path": "refs/zs/zs04-双臂向两侧张开.webp",
+    "source": "pose-1-standing.webp",
+    "cell": "第1行第4列",
+    "old": "C01",
+    "note": ""
+  },
+  {
+    "id": "zs05",
+    "name": "背面回头",
+    "type": "姿势图",
+    "path": "refs/zs/zs05-背面回头.webp",
+    "source": "pose-1-standing.webp",
+    "cell": "第2行第1列",
+    "old": "C01",
+    "note": ""
+  },
+  {
+    "id": "zs06",
+    "name": "双臂抱胸",
+    "type": "姿势图",
+    "path": "refs/zs/zs06-双臂抱胸.webp",
+    "source": "pose-1-standing.webp",
+    "cell": "第2行第2列",
+    "old": "C01",
+    "note": ""
+  },
+  {
+    "id": "zs07",
+    "name": "一手叉腰",
+    "type": "姿势图",
+    "path": "refs/zs/zs07-一手叉腰.webp",
+    "source": "pose-1-standing.webp",
+    "cell": "第2行第3列",
+    "old": "C01",
+    "note": ""
+  },
+  {
+    "id": "zs08",
+    "name": "向前行走",
+    "type": "姿势图",
+    "path": "refs/zs/zs08-向前行走.webp",
+    "source": "pose-1-standing.webp",
+    "cell": "第2行第4列",
+    "old": "C01",
+    "note": ""
+  },
+  {
+    "id": "zs09",
+    "name": "悬浮空中",
+    "type": "姿势图",
+    "path": "refs/zs/zs09-悬浮空中.webp",
+    "source": "pose-2-float-sit.webp",
+    "cell": "第1行第1列",
+    "old": "C02",
+    "note": ""
+  },
+  {
+    "id": "zs10",
+    "name": "坐草地",
+    "type": "姿势图",
+    "path": "refs/zs/zs10-坐草地.webp",
+    "source": "pose-2-float-sit.webp",
+    "cell": "第1行第2列",
+    "old": "C02",
+    "note": ""
+  },
+  {
+    "id": "zs11",
+    "name": "侧坐",
+    "type": "姿势图",
+    "path": "refs/zs/zs11-侧坐.webp",
+    "source": "pose-2-float-sit.webp",
+    "cell": "第1行第3列",
+    "old": "C02",
+    "note": ""
+  },
+  {
+    "id": "zs12",
+    "name": "斜上方俯瞰",
+    "type": "姿势图",
+    "path": "refs/zs/zs12-斜上方俯瞰.webp",
+    "source": "pose-2-float-sit.webp",
+    "cell": "第1行第4列",
+    "old": "C02",
+    "note": ""
+  },
+  {
+    "id": "zs13",
+    "name": "低角度仰拍",
+    "type": "姿势图",
+    "path": "refs/zs/zs13-低角度仰拍.webp",
+    "source": "pose-2-float-sit.webp",
+    "cell": "第2行第1列",
+    "old": "C02",
+    "note": ""
+  },
+  {
+    "id": "zs14",
+    "name": "面部特写",
+    "type": "姿势图",
+    "path": "refs/zs/zs14-面部特写.webp",
+    "source": "pose-2-float-sit.webp",
+    "cell": "第2行第2列",
+    "old": "C02",
+    "note": ""
+  },
+  {
+    "id": "zs15",
+    "name": "半身像",
+    "type": "姿势图",
+    "path": "refs/zs/zs15-半身像.webp",
+    "source": "pose-2-float-sit.webp",
+    "cell": "第2行第3列",
+    "old": "C02",
+    "note": ""
+  },
+  {
+    "id": "zs16",
+    "name": "双手叉腰",
+    "type": "姿势图",
+    "path": "refs/zs/zs16-双手叉腰.webp",
+    "source": "pose-2-float-sit.webp",
+    "cell": "第2行第4列",
+    "old": "C02",
+    "note": ""
+  },
+  {
+    "id": "zs17",
+    "name": "指向前方",
+    "type": "姿势图",
+    "path": "refs/zs/zs17-指向前方.webp",
+    "source": "pose-3-action.webp",
+    "cell": "第1行第1列",
+    "old": "C03",
+    "note": ""
+  },
+  {
+    "id": "zs18",
+    "name": "握拳战斗",
+    "type": "姿势图",
+    "path": "refs/zs/zs18-握拳战斗.webp",
+    "source": "pose-3-action.webp",
+    "cell": "第1行第2列",
+    "old": "C03",
+    "note": ""
+  },
+  {
+    "id": "zs19",
+    "name": "双手结印",
+    "type": "姿势图",
+    "path": "refs/zs/zs19-双手结印.webp",
+    "source": "pose-3-action.webp",
+    "cell": "第1行第3列",
+    "old": "C03",
+    "note": ""
+  },
+  {
+    "id": "zs20",
+    "name": "轻抚头发",
+    "type": "姿势图",
+    "path": "refs/zs/zs20-轻抚头发.webp",
+    "source": "pose-3-action.webp",
+    "cell": "第1行第4列",
+    "old": "C03",
+    "note": ""
+  },
+  {
+    "id": "zs21",
+    "name": "抬头望天",
+    "type": "姿势图",
+    "path": "refs/zs/zs21-抬头望天.webp",
+    "source": "pose-3-action.webp",
+    "cell": "第2行第1列",
+    "old": "C03",
+    "note": ""
+  },
+  {
+    "id": "zs22",
+    "name": "低头俯视",
+    "type": "姿势图",
+    "path": "refs/zs/zs22-低头俯视.webp",
+    "source": "pose-3-action.webp",
+    "cell": "第2行第2列",
+    "old": "C03",
+    "note": ""
+  },
+  {
+    "id": "zs23",
+    "name": "斜前站立",
+    "type": "姿势图",
+    "path": "refs/zs/zs23-斜前站立.webp",
+    "source": "pose-3-action.webp",
+    "cell": "第2行第3列",
+    "old": "C03",
+    "note": ""
+  },
+  {
+    "id": "zs24",
+    "name": "背面站立",
+    "type": "姿势图",
+    "path": "refs/zs/zs24-背面站立.webp",
+    "source": "pose-3-action.webp",
+    "cell": "第2行第4列",
+    "old": "C03",
+    "note": ""
+  },
+  {
+    "id": "zs25",
+    "name": "单膝跪地",
+    "type": "姿势图",
+    "path": "refs/zs/zs25-单膝跪地.webp",
+    "source": "pose-4-dynamic.webp",
+    "cell": "第1行第1列",
+    "old": "C04",
+    "note": ""
+  },
+  {
+    "id": "zs26",
+    "name": "蹲姿",
+    "type": "姿势图",
+    "path": "refs/zs/zs26-蹲姿.webp",
+    "source": "pose-4-dynamic.webp",
+    "cell": "第1行第2列",
+    "old": "C04",
+    "note": ""
+  },
+  {
+    "id": "zs27",
+    "name": "跃起空中",
+    "type": "姿势图",
+    "path": "refs/zs/zs27-跃起空中.webp",
+    "source": "pose-4-dynamic.webp",
+    "cell": "第1行第3列",
+    "old": "C04",
+    "note": ""
+  },
+  {
+    "id": "zs28",
+    "name": "向前奔跑",
+    "type": "姿势图",
+    "path": "refs/zs/zs28-向前奔跑.webp",
+    "source": "pose-4-dynamic.webp",
+    "cell": "第2行第1列",
+    "old": "C04",
+    "note": ""
+  },
+  {
+    "id": "zs29",
+    "name": "坐椅子",
+    "type": "姿势图",
+    "path": "refs/zs/zs29-坐椅子.webp",
+    "source": "pose-4-dynamic.webp",
+    "cell": "第2行第2列",
+    "old": "C04",
+    "note": ""
+  },
+  {
+    "id": "zs30",
+    "name": "靠墙站立",
+    "type": "姿势图",
+    "path": "refs/zs/zs30-靠墙站立.webp",
+    "source": "pose-4-dynamic.webp",
+    "cell": "第2行第3列",
+    "old": "C04",
+    "note": ""
+  },
+  {
+    "id": "zs31",
+    "name": "盘腿打坐",
+    "type": "姿势图",
+    "path": "refs/zs/zs31-盘腿打坐.webp",
+    "source": "pose-5-extra.webp",
+    "cell": "左半",
+    "old": "C05",
+    "note": ""
+  },
+  {
+    "id": "zs32",
+    "name": "侧卧",
+    "type": "姿势图",
+    "path": "refs/zs/zs32-侧卧.webp",
+    "source": "pose-5-extra.webp",
+    "cell": "右半",
+    "old": "C05",
+    "note": ""
+  },
+  {
+    "id": "zs33",
+    "name": "回眸",
+    "type": "姿势图",
+    "path": "refs/zs/zs33-回眸.webp",
+    "source": "pose-6-daily.webp",
+    "cell": "第1行第1列",
+    "old": "C06",
+    "note": ""
+  },
+  {
+    "id": "zs34",
+    "name": "伸懒腰",
+    "type": "姿势图",
+    "path": "refs/zs/zs34-伸懒腰.webp",
+    "source": "pose-6-daily.webp",
+    "cell": "第1行第2列",
+    "old": "C06",
+    "note": ""
+  },
+  {
+    "id": "zs35",
+    "name": "托腮",
+    "type": "姿势图",
+    "path": "refs/zs/zs35-托腮.webp",
+    "source": "pose-6-daily.webp",
+    "cell": "第1行第3列",
+    "old": "C06",
+    "note": ""
+  },
+  {
+    "id": "zs36",
+    "name": "挥手",
+    "type": "姿势图",
+    "path": "refs/zs/zs36-挥手.webp",
+    "source": "pose-6-daily.webp",
+    "cell": "第1行第4列",
+    "old": "C06",
+    "note": ""
+  },
+  {
+    "id": "zs37",
+    "name": "比心",
+    "type": "姿势图",
+    "path": "refs/zs/zs37-比心.webp",
+    "source": "pose-6-daily.webp",
+    "cell": "第1行第5列",
+    "old": "C06",
+    "note": ""
+  },
+  {
+    "id": "zs38",
+    "name": "提裙",
+    "type": "姿势图",
+    "path": "refs/zs/zs38-提裙.webp",
+    "source": "pose-6-daily.webp",
+    "cell": "第2行第1列",
+    "old": "C06",
+    "note": ""
+  },
+  {
+    "id": "zs39",
+    "name": "撑伞",
+    "type": "姿势图",
+    "path": "refs/zs/zs39-撑伞.webp",
+    "source": "pose-6-daily.webp",
+    "cell": "第2行第2列",
+    "old": "C06",
+    "note": ""
+  },
+  {
+    "id": "zs40",
+    "name": "读书",
+    "type": "姿势图",
+    "path": "refs/zs/zs40-读书.webp",
+    "source": "pose-6-daily.webp",
+    "cell": "第2行第3列",
+    "old": "C06",
+    "note": ""
+  },
+  {
+    "id": "zs41",
+    "name": "看手机",
+    "type": "姿势图",
+    "path": "refs/zs/zs41-看手机.webp",
+    "source": "pose-6-daily.webp",
+    "cell": "第2行第4列",
+    "old": "C06",
+    "note": ""
+  },
+  {
+    "id": "zs42",
+    "name": "端咖啡",
+    "type": "姿势图",
+    "path": "refs/zs/zs42-端咖啡.webp",
+    "source": "pose-6-daily.webp",
+    "cell": "第2行第5列",
+    "old": "C06",
+    "note": ""
+  },
+  {
+    "id": "zs43",
+    "name": "握剑",
+    "type": "姿势图",
+    "path": "refs/zs/zs43-握剑.webp",
+    "source": "pose-7-action.webp",
+    "cell": "第1行第1列",
+    "old": "C07",
+    "note": ""
+  },
+  {
+    "id": "zs44",
+    "name": "拉弓",
+    "type": "姿势图",
+    "path": "refs/zs/zs44-拉弓.webp",
+    "source": "pose-7-action.webp",
+    "cell": "第1行第2列",
+    "old": "C07",
+    "note": ""
+  },
+  {
+    "id": "zs45",
+    "name": "跳舞",
+    "type": "姿势图",
+    "path": "refs/zs/zs45-跳舞.webp",
+    "source": "pose-7-action.webp",
+    "cell": "第1行第3列",
+    "old": "C07",
+    "note": ""
+  },
+  {
+    "id": "zs46",
+    "name": "瑜伽",
+    "type": "姿势图",
+    "path": "refs/zs/zs46-瑜伽.webp",
+    "source": "pose-7-action.webp",
+    "cell": "第1行第4列",
+    "old": "C07",
+    "note": ""
+  },
+  {
+    "id": "zs47",
+    "name": "敬礼",
+    "type": "姿势图",
+    "path": "refs/zs/zs47-敬礼.webp",
+    "source": "pose-7-action.webp",
+    "cell": "第2行第1列",
+    "old": "C07",
+    "note": ""
+  },
+  {
+    "id": "zs48",
+    "name": "大拇指",
+    "type": "姿势图",
+    "path": "refs/zs/zs48-大拇指.webp",
+    "source": "pose-7-action.webp",
+    "cell": "第2行第2列",
+    "old": "C07",
+    "note": ""
+  },
+  {
+    "id": "zs49",
+    "name": "剪刀手",
+    "type": "姿势图",
+    "path": "refs/zs/zs49-剪刀手.webp",
+    "source": "pose-7-action.webp",
+    "cell": "第2行第3列",
+    "old": "C07",
+    "note": ""
+  },
+  {
+    "id": "zs50",
+    "name": "抱肩",
+    "type": "姿势图",
+    "path": "refs/zs/zs50-抱肩.webp",
+    "source": "pose-7-action.webp",
+    "cell": "第2行第4列",
+    "old": "C07",
+    "note": ""
+  },
+  {
+    "id": "zs51",
+    "name": "背手",
+    "type": "姿势图",
+    "path": "refs/zs/zs51-背手.webp",
+    "source": "pose-7-action.webp",
+    "cell": "第3行第1列",
+    "old": "C07",
+    "note": ""
+  },
+  {
+    "id": "zs52",
+    "name": "踮脚",
+    "type": "姿势图",
+    "path": "refs/zs/zs52-踮脚.webp",
+    "source": "pose-7-action.webp",
+    "cell": "第3行第2列",
+    "old": "C07",
+    "note": ""
+  },
+  {
+    "id": "zs53",
+    "name": "飞踢",
+    "type": "姿势图",
+    "path": "refs/zs/zs53-飞踢.webp",
+    "source": "pose-7-action.webp",
+    "cell": "第3行第3列",
+    "old": "C07",
+    "note": ""
+  },
+  {
+    "id": "zs54",
+    "name": "出拳",
+    "type": "姿势图",
+    "path": "refs/zs/zs54-出拳.webp",
+    "source": "pose-7-action.webp",
+    "cell": "第3行第4列",
+    "old": "C07",
+    "note": ""
+  },
+  {
+    "id": "zs55",
+    "name": "格挡",
+    "type": "姿势图",
+    "path": "refs/zs/zs55-格挡.webp",
+    "source": "pose-7-action.webp",
+    "cell": "第4行（单张）",
+    "old": "C07",
+    "note": ""
+  },
+  {
+    "id": "zs56",
+    "name": "椅子端坐",
+    "type": "姿势图",
+    "path": "refs/zs/zs56-椅子端坐.webp",
+    "source": "pose-8-chair.webp",
+    "cell": "第1行第1列",
+    "old": "C42",
+    "note": ""
+  },
+  {
+    "id": "zs57",
+    "name": "椅子翘腿",
+    "type": "姿势图",
+    "path": "refs/zs/zs57-椅子翘腿.webp",
+    "source": "pose-8-chair.webp",
+    "cell": "第1行第2列",
+    "old": "C42",
+    "note": ""
+  },
+  {
+    "id": "zs58",
+    "name": "椅子侧坐",
+    "type": "姿势图",
+    "path": "refs/zs/zs58-椅子侧坐.webp",
+    "source": "pose-8-chair.webp",
+    "cell": "第1行第3列",
+    "old": "C42",
+    "note": ""
+  },
+  {
+    "id": "zs59",
+    "name": "靠背抱胸",
+    "type": "姿势图",
+    "path": "refs/zs/zs59-靠背抱胸.webp",
+    "source": "pose-8-chair.webp",
+    "cell": "第2行第1列",
+    "old": "C42",
+    "note": ""
+  },
+  {
+    "id": "zs60",
+    "name": "前倾撑膝",
+    "type": "姿势图",
+    "path": "refs/zs/zs60-前倾撑膝.webp",
+    "source": "pose-8-chair.webp",
+    "cell": "第2行第2列",
+    "old": "C42",
+    "note": ""
+  },
+  {
+    "id": "zs61",
+    "name": "一脚踩椅面",
+    "type": "姿势图",
+    "path": "refs/zs/zs61-一脚踩椅面.webp",
+    "source": "pose-8-chair.webp",
+    "cell": "第2行第3列",
+    "old": "C42",
+    "note": ""
+  },
+  {
+    "id": "zs62",
+    "name": "脚踝交叉",
+    "type": "姿势图",
+    "path": "refs/zs/zs62-脚踝交叉.webp",
+    "source": "pose-8-chair.webp",
+    "cell": "第3行第1列",
+    "old": "C42",
+    "note": ""
+  },
+  {
+    "id": "zs63",
+    "name": "扶手托腮",
+    "type": "姿势图",
+    "path": "refs/zs/zs63-扶手托腮.webp",
+    "source": "pose-8-chair.webp",
+    "cell": "第3行第2列",
+    "old": "C42",
+    "note": ""
+  },
+  {
+    "id": "zs64",
+    "name": "反坐椅子",
+    "type": "姿势图",
+    "path": "refs/zs/zs64-反坐椅子.webp",
+    "source": "pose-8-chair.webp",
+    "cell": "第3行第3列",
+    "old": "C42",
+    "note": ""
+  },
+  {
+    "id": "zs65",
+    "name": "拉伸脖子",
+    "type": "姿势图",
+    "path": "refs/zs/zs65-拉伸脖子.webp",
+    "source": "pose-9-stretch.webp",
+    "cell": "第1行第1列",
+    "old": "C43",
+    "note": ""
+  },
+  {
+    "id": "zs66",
+    "name": "拉伸肩部",
+    "type": "姿势图",
+    "path": "refs/zs/zs66-拉伸肩部.webp",
+    "source": "pose-9-stretch.webp",
+    "cell": "第1行第2列",
+    "old": "C43",
+    "note": ""
+  },
+  {
+    "id": "zs67",
+    "name": "举臂伸展",
+    "type": "姿势图",
+    "path": "refs/zs/zs67-举臂伸展.webp",
+    "source": "pose-9-stretch.webp",
+    "cell": "第1行第3列",
+    "old": "C43",
+    "note": ""
+  },
+  {
+    "id": "zs68",
+    "name": "侧弯拉伸",
+    "type": "姿势图",
+    "path": "refs/zs/zs68-侧弯拉伸.webp",
+    "source": "pose-9-stretch.webp",
+    "cell": "第2行第1列",
+    "old": "C43",
+    "note": ""
+  },
+  {
+    "id": "zs69",
+    "name": "前屈摸脚尖",
+    "type": "姿势图",
+    "path": "refs/zs/zs69-前屈摸脚尖.webp",
+    "source": "pose-9-stretch.webp",
+    "cell": "第2行第2列",
+    "old": "C43",
+    "note": ""
+  },
+  {
+    "id": "zs70",
+    "name": "拉大腿前侧",
+    "type": "姿势图",
+    "path": "refs/zs/zs70-拉大腿前侧.webp",
+    "source": "pose-9-stretch.webp",
+    "cell": "第2行第3列",
+    "old": "C43",
+    "note": ""
+  },
+  {
+    "id": "zs71",
+    "name": "弓步拉小腿",
+    "type": "姿势图",
+    "path": "refs/zs/zs71-弓步拉小腿.webp",
+    "source": "pose-9-stretch.webp",
+    "cell": "第3行第1列",
+    "old": "C43",
+    "note": ""
+  },
+  {
+    "id": "zs72",
+    "name": "坐地前屈",
+    "type": "姿势图",
+    "path": "refs/zs/zs72-坐地前屈.webp",
+    "source": "pose-9-stretch.webp",
+    "cell": "第3行第2列",
+    "old": "C43",
+    "note": ""
+  },
+  {
+    "id": "zs73",
+    "name": "蝴蝶坐",
+    "type": "姿势图",
+    "path": "refs/zs/zs73-蝴蝶坐.webp",
+    "source": "pose-9-stretch.webp",
+    "cell": "第3行第3列",
+    "old": "C43",
+    "note": ""
+  },
+  {
+    "id": "fz01",
+    "name": "紫色连体泳装",
+    "type": "服装",
+    "path": "refs/fz/fz01-紫色连体泳装.webp",
+    "source": "outfit-1.webp",
+    "cell": "第1行第1列",
+    "old": "C08",
+    "note": ""
+  },
+  {
+    "id": "fz02",
+    "name": "白色连体泳装",
+    "type": "服装",
+    "path": "refs/fz/fz02-白色连体泳装.webp",
+    "source": "outfit-1.webp",
+    "cell": "第1行第2列",
+    "old": "C08",
+    "note": ""
+  },
+  {
+    "id": "fz03",
+    "name": "黑色连体泳装",
+    "type": "服装",
+    "path": "refs/fz/fz03-黑色连体泳装.webp",
+    "source": "outfit-1.webp",
+    "cell": "第1行第3列",
+    "old": "C08",
+    "note": ""
+  },
+  {
+    "id": "fz04",
+    "name": "红色连体泳装",
+    "type": "服装",
+    "path": "refs/fz/fz04-红色连体泳装.webp",
+    "source": "outfit-1.webp",
+    "cell": "第1行第4列",
+    "old": "C08",
+    "note": ""
+  },
+  {
+    "id": "fz05",
+    "name": "粉色连体泳装",
+    "type": "服装",
+    "path": "refs/fz/fz05-粉色连体泳装.webp",
+    "source": "outfit-1.webp",
+    "cell": "第2行第1列",
+    "old": "C08",
+    "note": ""
+  },
+  {
+    "id": "fz06",
+    "name": "和服",
+    "type": "服装",
+    "path": "refs/fz/fz06-和服.webp",
+    "source": "outfit-1.webp",
+    "cell": "第2行第2列",
+    "old": "C08",
+    "note": ""
+  },
+  {
+    "id": "fz07",
+    "name": "忍者服",
+    "type": "服装",
+    "path": "refs/fz/fz07-忍者服.webp",
+    "source": "outfit-1.webp",
+    "cell": "第2行第3列",
+    "old": "C08",
+    "note": ""
+  },
+  {
+    "id": "fz08",
+    "name": "紫色礼服长裙",
+    "type": "服装",
+    "path": "refs/fz/fz08-紫色礼服长裙.webp",
+    "source": "outfit-1.webp",
+    "cell": "第2行第4列",
+    "old": "C08",
+    "note": ""
+  },
+  {
+    "id": "fz09",
+    "name": "蓝色花纹比基尼",
+    "type": "服装",
+    "path": "refs/fz/fz09-蓝色花纹比基尼.webp",
+    "source": "outfit-1.webp",
+    "cell": "第3行第1列",
+    "old": "C08",
+    "note": ""
+  },
+  {
+    "id": "fz10",
+    "name": "紫色比基尼",
+    "type": "服装",
+    "path": "refs/fz/fz10-紫色比基尼.webp",
+    "source": "outfit-1.webp",
+    "cell": "第3行第2列",
+    "old": "C08",
+    "note": ""
+  },
+  {
+    "id": "fz11",
+    "name": "白色比基尼",
+    "type": "服装",
+    "path": "refs/fz/fz11-白色比基尼.webp",
+    "source": "outfit-1.webp",
+    "cell": "第3行第3列",
+    "old": "C08",
+    "note": ""
+  },
+  {
+    "id": "fz12",
+    "name": "黑色比基尼",
+    "type": "服装",
+    "path": "refs/fz/fz12-黑色比基尼.webp",
+    "source": "outfit-1.webp",
+    "cell": "第3行第4列",
+    "old": "C08",
+    "note": ""
+  },
+  {
+    "id": "fz13",
+    "name": "红色连体泳装2",
+    "type": "服装",
+    "path": "refs/fz/fz13-红色连体泳装2.webp",
+    "source": "outfit-2.webp",
+    "cell": "第1行第1列",
+    "old": "C09",
+    "note": ""
+  },
+  {
+    "id": "fz14",
+    "name": "粉色连体泳装2",
+    "type": "服装",
+    "path": "refs/fz/fz14-粉色连体泳装2.webp",
+    "source": "outfit-2.webp",
+    "cell": "第1行第2列",
+    "old": "C09",
+    "note": ""
+  },
+  {
+    "id": "fz15",
+    "name": "校服",
+    "type": "服装",
+    "path": "refs/fz/fz15-校服.webp",
+    "source": "outfit-2.webp",
+    "cell": "第1行第3列",
+    "old": "C09",
+    "note": ""
+  },
+  {
+    "id": "fz16",
+    "name": "水手服",
+    "type": "服装",
+    "path": "refs/fz/fz16-水手服.webp",
+    "source": "outfit-2.webp",
+    "cell": "第1行第4列",
+    "old": "C09",
+    "note": ""
+  },
+  {
+    "id": "fz17",
+    "name": "黑色西装",
+    "type": "服装",
+    "path": "refs/fz/fz17-黑色西装.webp",
+    "source": "outfit-2.webp",
+    "cell": "第2行第1列",
+    "old": "C09",
+    "note": ""
+  },
+  {
+    "id": "fz18",
+    "name": "灰色西装套裙",
+    "type": "服装",
+    "path": "refs/fz/fz18-灰色西装套裙.webp",
+    "source": "outfit-2.webp",
+    "cell": "第2行第2列",
+    "old": "C09",
+    "note": ""
+  },
+  {
+    "id": "fz19",
+    "name": "职业装",
+    "type": "服装",
+    "path": "refs/fz/fz19-职业装.webp",
+    "source": "outfit-2.webp",
+    "cell": "第2行第3列",
+    "old": "C09",
+    "note": ""
+  },
+  {
+    "id": "fz20",
+    "name": "女仆装",
+    "type": "服装",
+    "path": "refs/fz/fz20-女仆装.webp",
+    "source": "outfit-2.webp",
+    "cell": "第2行第4列",
+    "old": "C09",
+    "note": ""
+  },
+  {
+    "id": "fz21",
+    "name": "红色旗袍",
+    "type": "服装",
+    "path": "refs/fz/fz21-红色旗袍.webp",
+    "source": "outfit-2.webp",
+    "cell": "第3行第1列",
+    "old": "C09",
+    "note": ""
+  },
+  {
+    "id": "fz22",
+    "name": "粉色汉服",
+    "type": "服装",
+    "path": "refs/fz/fz22-粉色汉服.webp",
+    "source": "outfit-2.webp",
+    "cell": "第3行第2列",
+    "old": "C09",
+    "note": ""
+  },
+  {
+    "id": "fz23",
+    "name": "运动装",
+    "type": "服装",
+    "path": "refs/fz/fz23-运动装.webp",
+    "source": "outfit-2.webp",
+    "cell": "第3行第3列",
+    "old": "C09",
+    "note": ""
+  },
+  {
+    "id": "fz24",
+    "name": "浅紫瑜伽服",
+    "type": "服装",
+    "path": "refs/fz/fz24-浅紫瑜伽服.webp",
+    "source": "outfit-2.webp",
+    "cell": "第3行第4列",
+    "old": "C09",
+    "note": ""
+  },
+  {
+    "id": "fz25",
+    "name": "浅紫睡衣",
+    "type": "服装",
+    "path": "refs/fz/fz25-浅紫睡衣.webp",
+    "source": "outfit-3.webp",
+    "cell": "第1行第1列",
+    "old": "C10",
+    "note": ""
+  },
+  {
+    "id": "fz26",
+    "name": "白色婚纱",
+    "type": "服装",
+    "path": "refs/fz/fz26-白色婚纱.webp",
+    "source": "outfit-3.webp",
+    "cell": "第1行第2列",
+    "old": "C10",
+    "note": ""
+  },
+  {
+    "id": "fz27",
+    "name": "银色铠甲",
+    "type": "服装",
+    "path": "refs/fz/fz27-银色铠甲.webp",
+    "source": "outfit-3.webp",
+    "cell": "第1行第3列",
+    "old": "C10",
+    "note": ""
+  },
+  {
+    "id": "fz28",
+    "name": "深蓝披风",
+    "type": "服装",
+    "path": "refs/fz/fz28-深蓝披风.webp",
+    "source": "outfit-3.webp",
+    "cell": "第1行第4列",
+    "old": "C10",
+    "note": ""
+  },
+  {
+    "id": "fz29",
+    "name": "白T恤牛仔裤",
+    "type": "服装",
+    "path": "refs/fz/fz29-白T恤牛仔裤.webp",
+    "source": "outfit-3.webp",
+    "cell": "第1行第5列",
+    "old": "C10",
+    "note": ""
+  },
+  {
+    "id": "fz30",
+    "name": "紫色连帽卫衣",
+    "type": "服装",
+    "path": "refs/fz/fz30-紫色连帽卫衣.webp",
+    "source": "outfit-3.webp",
+    "cell": "第2行第1列",
+    "old": "C10",
+    "note": ""
+  },
+  {
+    "id": "fz31",
+    "name": "白色毛衣短裙",
+    "type": "服装",
+    "path": "refs/fz/fz31-白色毛衣短裙.webp",
+    "source": "outfit-3.webp",
+    "cell": "第2行第2列",
+    "old": "C10",
+    "note": ""
+  },
+  {
+    "id": "fz32",
+    "name": "卡其大衣",
+    "type": "服装",
+    "path": "refs/fz/fz32-卡其大衣.webp",
+    "source": "outfit-3.webp",
+    "cell": "第2行第3列",
+    "old": "C10",
+    "note": ""
+  },
+  {
+    "id": "fz33",
+    "name": "黑色皮夹克",
+    "type": "服装",
+    "path": "refs/fz/fz33-黑色皮夹克.webp",
+    "source": "outfit-3.webp",
+    "cell": "第2行第4列",
+    "old": "C10",
+    "note": ""
+  },
+  {
+    "id": "fz34",
+    "name": "牛仔外套",
+    "type": "服装",
+    "path": "refs/fz/fz34-牛仔外套.webp",
+    "source": "outfit-3.webp",
+    "cell": "第3行第1列",
+    "old": "C10",
+    "note": ""
+  },
+  {
+    "id": "fz35",
+    "name": "白T恤短裤",
+    "type": "服装",
+    "path": "refs/fz/fz35-白T恤短裤.webp",
+    "source": "outfit-3.webp",
+    "cell": "第3行第2列",
+    "old": "C10",
+    "note": ""
+  },
+  {
+    "id": "fz36",
+    "name": "白衬衫短裙",
+    "type": "服装",
+    "path": "refs/fz/fz36-白衬衫短裙.webp",
+    "source": "outfit-3.webp",
+    "cell": "第3行第3列",
+    "old": "C10",
+    "note": ""
+  },
+  {
+    "id": "fz37",
+    "name": "浅紫长裙",
+    "type": "服装",
+    "path": "refs/fz/fz37-浅紫长裙.webp",
+    "source": "outfit-3.webp",
+    "cell": "第3行第4列",
+    "old": "C10",
+    "note": ""
+  },
+  {
+    "id": "fz38",
+    "name": "深紫晚礼服",
+    "type": "服装",
+    "path": "refs/fz/fz38-深紫晚礼服.webp",
+    "source": "outfit-4.webp",
+    "cell": "第1行第1列",
+    "old": "C11",
+    "note": ""
+  },
+  {
+    "id": "fz39",
+    "name": "浅紫小礼服",
+    "type": "服装",
+    "path": "refs/fz/fz39-浅紫小礼服.webp",
+    "source": "outfit-4.webp",
+    "cell": "第1行第2列",
+    "old": "C11",
+    "note": ""
+  },
+  {
+    "id": "fz40",
+    "name": "浅紫改良旗袍",
+    "type": "服装",
+    "path": "refs/fz/fz40-浅紫改良旗袍.webp",
+    "source": "outfit-4.webp",
+    "cell": "第1行第3列",
+    "old": "C11",
+    "note": ""
+  },
+  {
+    "id": "fz41",
+    "name": "粉白洛丽塔裙",
+    "type": "服装",
+    "path": "refs/fz/fz41-粉白洛丽塔裙.webp",
+    "source": "outfit-4.webp",
+    "cell": "第1行第4列",
+    "old": "C11",
+    "note": ""
+  },
+  {
+    "id": "fz42",
+    "name": "黑色哥特风裙",
+    "type": "服装",
+    "path": "refs/fz/fz42-黑色哥特风裙.webp",
+    "source": "outfit-4.webp",
+    "cell": "第2行第1列",
+    "old": "C11",
+    "note": ""
+  },
+  {
+    "id": "fz43",
+    "name": "朋克风",
+    "type": "服装",
+    "path": "refs/fz/fz43-朋克风.webp",
+    "source": "outfit-4.webp",
+    "cell": "第2行第2列",
+    "old": "C11",
+    "note": ""
+  },
+  {
+    "id": "fz44",
+    "name": "街头潮服",
+    "type": "服装",
+    "path": "refs/fz/fz44-街头潮服.webp",
+    "source": "outfit-4.webp",
+    "cell": "第2行第3列",
+    "old": "C11",
+    "note": ""
+  },
+  {
+    "id": "fz45",
+    "name": "白大褂",
+    "type": "服装",
+    "path": "refs/fz/fz45-白大褂.webp",
+    "source": "outfit-4.webp",
+    "cell": "第2行第4列",
+    "old": "C11",
+    "note": ""
+  },
+  {
+    "id": "fz46",
+    "name": "护士服",
+    "type": "服装",
+    "path": "refs/fz/fz46-护士服.webp",
+    "source": "outfit-4.webp",
+    "cell": "第3行第1列",
+    "old": "C11",
+    "note": ""
+  },
+  {
+    "id": "fz47",
+    "name": "警服",
+    "type": "服装",
+    "path": "refs/fz/fz47-警服.webp",
+    "source": "outfit-4.webp",
+    "cell": "第3行第2列",
+    "old": "C11",
+    "note": ""
+  },
+  {
+    "id": "fz48",
+    "name": "日常休闲装",
+    "type": "服装",
+    "path": "refs/fz/fz48-日常休闲装.webp",
+    "source": "outfit-4.webp",
+    "cell": "第3行第3列",
+    "old": "C11",
+    "note": ""
+  },
+  {
+    "id": "fz49",
+    "name": "制服",
+    "type": "服装",
+    "path": "refs/fz/fz49-制服.webp",
+    "source": "outfit-4.webp",
+    "cell": "第3行第4列",
+    "old": "C11",
+    "note": ""
+  },
+  {
+    "id": "fz50",
+    "name": "红色连体泳装海滩款",
+    "type": "服装",
+    "path": "refs/fz/fz50-红色连体泳装海滩款.webp",
+    "source": "outfit-bikini-red.webp",
+    "cell": "整图（原为单张）",
+    "old": "C12",
+    "note": ""
+  },
+  {
+    "id": "fz51",
+    "name": "粉色荷叶边比基尼海滩款",
+    "type": "服装",
+    "path": "refs/fz/fz51-粉色荷叶边比基尼海滩款.webp",
+    "source": "outfit-bikini-pink.webp",
+    "cell": "整图（原为单张）",
+    "old": "C13",
+    "note": ""
+  },
+  {
+    "id": "fz52",
+    "name": "红色三角比基尼海滩款",
+    "type": "服装",
+    "path": "refs/fz/fz52-红色三角比基尼海滩款.webp",
+    "source": "outfit-bikini-red-2.webp",
+    "cell": "整图（原为单张）",
+    "old": "C14",
+    "note": ""
+  },
+  {
+    "id": "fz53",
+    "name": "白色比基尼满意款",
+    "type": "服装",
+    "path": "refs/fz/fz53-白色比基尼满意款.webp",
+    "source": "bikini-white.webp",
+    "cell": "整图（原为单张）",
+    "old": "C15",
+    "note": ""
+  },
+  {
+    "id": "fz54",
+    "name": "大红色比基尼满意款同款",
+    "type": "服装",
+    "path": "refs/fz/fz54-大红色比基尼满意款同款.webp",
+    "source": "bikini-red.webp",
+    "cell": "整图（原为单张）",
+    "old": "C16",
+    "note": ""
+  },
+  {
+    "id": "fz55",
+    "name": "粉红色比基尼满意款同款",
+    "type": "服装",
+    "path": "refs/fz/fz55-粉红色比基尼满意款同款.webp",
+    "source": "bikini-pink.webp",
+    "cell": "整图（原为单张）",
+    "old": "C17",
+    "note": ""
+  },
+  {
+    "id": "fz56",
+    "name": "黑色比基尼满意款同款",
+    "type": "服装",
+    "path": "refs/fz/fz56-黑色比基尼满意款同款.webp",
+    "source": "bikini-black.webp",
+    "cell": "整图（原为单张）",
+    "old": "C18",
+    "note": ""
+  },
+  {
+    "id": "fz57",
+    "name": "紫色比基尼满意款同款",
+    "type": "服装",
+    "path": "refs/fz/fz57-紫色比基尼满意款同款.webp",
+    "source": "bikini-purple.webp",
+    "cell": "整图（原为单张）",
+    "old": "C19",
+    "note": ""
+  },
+  {
+    "id": "fx01",
+    "name": "披散长发",
+    "type": "发型",
+    "path": "refs/fx/fx01-披散长发.webp",
+    "source": "hairstyles.webp",
+    "cell": "第1行第1列",
+    "old": "C20",
+    "note": ""
+  },
+  {
+    "id": "fx02",
+    "name": "双马尾",
+    "type": "发型",
+    "path": "refs/fx/fx02-双马尾.webp",
+    "source": "hairstyles.webp",
+    "cell": "第1行第2列",
+    "old": "C20",
+    "note": ""
+  },
+  {
+    "id": "fx03",
+    "name": "高马尾",
+    "type": "发型",
+    "path": "refs/fx/fx03-高马尾.webp",
+    "source": "hairstyles.webp",
+    "cell": "第1行第3列",
+    "old": "C20",
+    "note": ""
+  },
+  {
+    "id": "fx04",
+    "name": "盘发",
+    "type": "发型",
+    "path": "refs/fx/fx04-盘发.webp",
+    "source": "hairstyles.webp",
+    "cell": "第1行第4列",
+    "old": "C20",
+    "note": ""
+  },
+  {
+    "id": "fx05",
+    "name": "麻花辫",
+    "type": "发型",
+    "path": "refs/fx/fx05-麻花辫.webp",
+    "source": "hairstyles.webp",
+    "cell": "第2行第1列",
+    "old": "C20",
+    "note": ""
+  },
+  {
+    "id": "fx06",
+    "name": "短发",
+    "type": "发型",
+    "path": "refs/fx/fx06-短发.webp",
+    "source": "hairstyles.webp",
+    "cell": "第2行第2列",
+    "old": "C20",
+    "note": ""
+  },
+  {
+    "id": "fx07",
+    "name": "姬发式长发齐刘海",
+    "type": "发型",
+    "path": "refs/fx/fx07-姬发式长发齐刘海.webp",
+    "source": "hairstyles.webp",
+    "cell": "第2行第3列",
+    "old": "C20",
+    "note": ""
+  },
+  {
+    "id": "fg01",
+    "name": "火影TV动画原画风",
+    "type": "风格",
+    "path": "refs/fg/fg01-火影TV动画原画风.webp",
+    "source": "styles.webp",
+    "cell": "第1行第1列",
+    "old": "C21",
+    "note": ""
+  },
+  {
+    "id": "fg02",
+    "name": "现代动画风",
+    "type": "风格",
+    "path": "refs/fg/fg02-现代动画风.webp",
+    "source": "styles.webp",
+    "cell": "第1行第2列",
+    "old": "C21",
+    "note": ""
+  },
+  {
+    "id": "fg03",
+    "name": "写实风",
+    "type": "风格",
+    "path": "refs/fg/fg03-写实风.webp",
+    "source": "styles.webp",
+    "cell": "第1行第3列",
+    "old": "C21",
+    "note": ""
+  },
+  {
+    "id": "fg04",
+    "name": "水彩风",
+    "type": "风格",
+    "path": "refs/fg/fg04-水彩风.webp",
+    "source": "styles.webp",
+    "cell": "第1行第4列",
+    "old": "C21",
+    "note": ""
+  },
+  {
+    "id": "fg05",
+    "name": "油画风",
+    "type": "风格",
+    "path": "refs/fg/fg05-油画风.webp",
+    "source": "styles.webp",
+    "cell": "第1行第5列",
+    "old": "C21",
+    "note": ""
+  },
+  {
+    "id": "fg06",
+    "name": "像素画风",
+    "type": "风格",
+    "path": "refs/fg/fg06-像素画风.webp",
+    "source": "styles.webp",
+    "cell": "第2行第1列",
+    "old": "C21",
+    "note": ""
+  },
+  {
+    "id": "fg07",
+    "name": "Q版",
+    "type": "风格",
+    "path": "refs/fg/fg07-Q版.webp",
+    "source": "styles.webp",
+    "cell": "第2行第2列",
+    "old": "C21",
+    "note": ""
+  },
+  {
+    "id": "fg08",
+    "name": "水墨风",
+    "type": "风格",
+    "path": "refs/fg/fg08-水墨风.webp",
+    "source": "styles.webp",
+    "cell": "第2行第3列",
+    "old": "C21",
+    "note": ""
+  },
+  {
+    "id": "fg09",
+    "name": "赛博朋克风",
+    "type": "风格",
+    "path": "refs/fg/fg09-赛博朋克风.webp",
+    "source": "styles.webp",
+    "cell": "第2行第4列",
+    "old": "C21",
+    "note": ""
+  },
+  {
+    "id": "fg10",
+    "name": "吉卜力风",
+    "type": "风格",
+    "path": "refs/fg/fg10-吉卜力风.webp",
+    "source": "styles.webp",
+    "cell": "第2行第5列",
+    "old": "C21",
+    "note": ""
+  },
+  {
+    "id": "rw01",
+    "name": "纲手-全身",
+    "type": "人物",
+    "path": "refs/rw/rw01-纲手-全身.webp",
+    "source": "characters/tsunade.jpg",
+    "cell": "整图",
+    "old": "C22",
+    "note": "源图仅408px宽，面部裁图偏小"
+  },
+  {
+    "id": "rw02",
+    "name": "纲手-面部",
+    "type": "人物",
+    "path": "refs/rw/rw02-纲手-面部.webp",
+    "source": "characters/tsunade.jpg",
+    "cell": "头部裁切(110,8,171x171)放大2倍",
+    "old": "C22",
+    "note": "源图仅408px宽，面部裁图偏小"
+  },
+  {
+    "id": "rw03",
+    "name": "纲手-上身细节",
+    "type": "人物",
+    "path": "refs/rw/rw03-纲手-上身细节.webp",
+    "source": "characters/tsunade.jpg",
+    "cell": "上半身裁切(头至腰)",
+    "old": "C22",
+    "note": "源图仅408px宽，面部裁图偏小"
+  },
+  {
+    "id": "rw04",
+    "name": "雏田-全身",
+    "type": "人物",
+    "path": "refs/rw/rw04-雏田-全身.webp",
+    "source": "characters/hinata.jpg",
+    "cell": "整图",
+    "old": "C23",
+    "note": ""
+  },
+  {
+    "id": "rw05",
+    "name": "雏田-面部",
+    "type": "人物",
+    "path": "refs/rw/rw05-雏田-面部.webp",
+    "source": "characters/hinata.jpg",
+    "cell": "头部裁切(334,34,483x483)放大2倍",
+    "old": "C23",
+    "note": ""
+  },
+  {
+    "id": "rw06",
+    "name": "雏田-上身细节",
+    "type": "人物",
+    "path": "refs/rw/rw06-雏田-上身细节.webp",
+    "source": "characters/hinata.jpg",
+    "cell": "上半身裁切(头至腰)",
+    "old": "C23",
+    "note": ""
+  },
+  {
+    "id": "rw07",
+    "name": "小樱-全身",
+    "type": "人物",
+    "path": "refs/rw/rw07-小樱-全身.webp",
+    "source": "characters/sakura.jpg",
+    "cell": "整图",
+    "old": "C24",
+    "note": ""
+  },
+  {
+    "id": "rw08",
+    "name": "小樱-面部",
+    "type": "人物",
+    "path": "refs/rw/rw08-小樱-面部.webp",
+    "source": "characters/sakura.jpg",
+    "cell": "头部裁切(248,87,336x336)放大2倍",
+    "old": "C24",
+    "note": ""
+  },
+  {
+    "id": "rw09",
+    "name": "小樱-上身细节",
+    "type": "人物",
+    "path": "refs/rw/rw09-小樱-上身细节.webp",
+    "source": "characters/sakura.jpg",
+    "cell": "上半身裁切(头至腰)",
+    "old": "C24",
+    "note": ""
+  },
+  {
+    "id": "rw10",
+    "name": "井野-全身",
+    "type": "人物",
+    "path": "refs/rw/rw10-井野-全身.webp",
+    "source": "characters/ino.webp",
+    "cell": "整图",
+    "old": "C25",
+    "note": ""
+  },
+  {
+    "id": "rw11",
+    "name": "井野-面部",
+    "type": "人物",
+    "path": "refs/rw/rw11-井野-面部.webp",
+    "source": "characters/ino.webp",
+    "cell": "头部裁切(357,18,483x483)放大2倍",
+    "old": "C25",
+    "note": ""
+  },
+  {
+    "id": "rw12",
+    "name": "井野-上身细节",
+    "type": "人物",
+    "path": "refs/rw/rw12-井野-上身细节.webp",
+    "source": "characters/ino.webp",
+    "cell": "上半身裁切(头至腰)",
+    "old": "C25",
+    "note": ""
+  },
+  {
+    "id": "rw13",
+    "name": "天天-全身",
+    "type": "人物",
+    "path": "refs/rw/rw13-天天-全身.webp",
+    "source": "characters/tenten.jpg",
+    "cell": "整图",
+    "old": "C26",
+    "note": ""
+  },
+  {
+    "id": "rw14",
+    "name": "天天-面部",
+    "type": "人物",
+    "path": "refs/rw/rw14-天天-面部.webp",
+    "source": "characters/tenten.jpg",
+    "cell": "头部裁切(281,0,302x302)放大2倍",
+    "old": "C26",
+    "note": ""
+  },
+  {
+    "id": "rw15",
+    "name": "天天-上身细节",
+    "type": "人物",
+    "path": "refs/rw/rw15-天天-上身细节.webp",
+    "source": "characters/tenten.jpg",
+    "cell": "上半身裁切(头至腰)",
+    "old": "C26",
+    "note": ""
+  },
+  {
+    "id": "rw16",
+    "name": "手鞠-全身",
+    "type": "人物",
+    "path": "refs/rw/rw16-手鞠-全身.webp",
+    "source": "characters/temari.jpg",
+    "cell": "整图",
+    "old": "C27",
+    "note": ""
+  },
+  {
+    "id": "rw17",
+    "name": "手鞠-面部",
+    "type": "人物",
+    "path": "refs/rw/rw17-手鞠-面部.webp",
+    "source": "characters/temari.jpg",
+    "cell": "头部裁切(223,139,323x323)放大2倍",
+    "old": "C27",
+    "note": ""
+  },
+  {
+    "id": "rw18",
+    "name": "手鞠-上身细节",
+    "type": "人物",
+    "path": "refs/rw/rw18-手鞠-上身细节.webp",
+    "source": "characters/temari.jpg",
+    "cell": "上半身裁切(头至腰)",
+    "old": "C27",
+    "note": ""
+  },
+  {
+    "id": "rw19",
+    "name": "小南-全身",
+    "type": "人物",
+    "path": "refs/rw/rw19-小南-全身.webp",
+    "source": "characters/konan.jpg",
+    "cell": "整图",
+    "old": "C28",
+    "note": ""
+  },
+  {
+    "id": "rw20",
+    "name": "小南-面部",
+    "type": "人物",
+    "path": "refs/rw/rw20-小南-面部.webp",
+    "source": "characters/konan.jpg",
+    "cell": "头部裁切(213,68,309x309)放大2倍",
+    "old": "C28",
+    "note": ""
+  },
+  {
+    "id": "rw21",
+    "name": "小南-上身细节",
+    "type": "人物",
+    "path": "refs/rw/rw21-小南-上身细节.webp",
+    "source": "characters/konan.jpg",
+    "cell": "上半身裁切(头至腰)",
+    "old": "C28",
+    "note": ""
+  },
+  {
+    "id": "rw22",
+    "name": "照美冥-全身",
+    "type": "人物",
+    "path": "refs/rw/rw22-照美冥-全身.webp",
+    "source": "characters/mei.jpg",
+    "cell": "整图",
+    "old": "C29",
+    "note": ""
+  },
+  {
+    "id": "rw23",
+    "name": "照美冥-面部",
+    "type": "人物",
+    "path": "refs/rw/rw23-照美冥-面部.webp",
+    "source": "characters/mei.jpg",
+    "cell": "头部裁切(203,61,274x274)放大2倍",
+    "old": "C29",
+    "note": ""
+  },
+  {
+    "id": "rw24",
+    "name": "照美冥-上身细节",
+    "type": "人物",
+    "path": "refs/rw/rw24-照美冥-上身细节.webp",
+    "source": "characters/mei.jpg",
+    "cell": "上半身裁切(头至腰)",
+    "old": "C29",
+    "note": ""
+  },
+  {
+    "id": "rw25",
+    "name": "萨姆伊-全身",
+    "type": "人物",
+    "path": "refs/rw/rw25-萨姆伊-全身.webp",
+    "source": "characters/samui.webp",
+    "cell": "整图",
+    "old": "C30",
+    "note": ""
+  },
+  {
+    "id": "rw26",
+    "name": "萨姆伊-面部",
+    "type": "人物",
+    "path": "refs/rw/rw26-萨姆伊-面部.webp",
+    "source": "characters/samui.webp",
+    "cell": "头部裁切(334,64,483x483)放大2倍",
+    "old": "C30",
+    "note": ""
+  },
+  {
+    "id": "rw27",
+    "name": "萨姆伊-上身细节",
+    "type": "人物",
+    "path": "refs/rw/rw27-萨姆伊-上身细节.webp",
+    "source": "characters/samui.webp",
+    "cell": "上半身裁切(头至腰)",
+    "old": "C30",
+    "note": ""
+  },
+  {
+    "id": "rw28",
+    "name": "美琴-全身",
+    "type": "人物",
+    "path": "refs/rw/rw28-美琴-全身.webp",
+    "source": "characters/mikoto.webp",
+    "cell": "整图",
+    "old": "C31",
+    "note": "必须用原mikoto.webp，用户确认像；源图486px宽、边缘略糊"
+  },
+  {
+    "id": "rw29",
+    "name": "美琴-面部",
+    "type": "人物",
+    "path": "refs/rw/rw29-美琴-面部.webp",
+    "source": "characters/mikoto.webp",
+    "cell": "头部裁切(179,19,204x204)放大2倍",
+    "old": "C31",
+    "note": "必须用原mikoto.webp，用户确认像；源图486px宽、边缘略糊"
+  },
+  {
+    "id": "rw30",
+    "name": "美琴-上身细节",
+    "type": "人物",
+    "path": "refs/rw/rw30-美琴-上身细节.webp",
+    "source": "characters/mikoto.webp",
+    "cell": "上半身裁切(头至腰)",
+    "old": "C31",
+    "note": "必须用原mikoto.webp，用户确认像；源图486px宽、边缘略糊"
+  },
+  {
+    "id": "rw31",
+    "name": "辉夜-全身",
+    "type": "人物",
+    "path": "refs/rw/rw31-辉夜-全身.webp",
+    "source": "characters/kaguya.webp",
+    "cell": "整图",
+    "old": "C32",
+    "note": "人物偏左、脸小，面部裁图偏小"
+  },
+  {
+    "id": "rw32",
+    "name": "辉夜-面部",
+    "type": "人物",
+    "path": "refs/rw/rw32-辉夜-面部.webp",
+    "source": "characters/kaguya.webp",
+    "cell": "头部裁切(36,3,504x504)放大2倍",
+    "old": "C32",
+    "note": "人物偏左、脸小，面部裁图偏小"
+  },
+  {
+    "id": "rw33",
+    "name": "辉夜-上身细节",
+    "type": "人物",
+    "path": "refs/rw/rw33-辉夜-上身细节.webp",
+    "source": "characters/kaguya.webp",
+    "cell": "上半身裁切(头至腰)",
+    "old": "C32",
+    "note": "人物偏左、脸小，面部裁图偏小"
+  },
+  {
+    "id": "rw34",
+    "name": "玖辛奈-全身",
+    "type": "人物",
+    "path": "refs/rw/rw34-玖辛奈-全身.webp",
+    "source": "characters/kushina.jpg",
+    "cell": "整图",
+    "old": "C33",
+    "note": ""
+  },
+  {
+    "id": "rw35",
+    "name": "玖辛奈-面部",
+    "type": "人物",
+    "path": "refs/rw/rw35-玖辛奈-面部.webp",
+    "source": "characters/kushina.jpg",
+    "cell": "头部裁切(232,34,336x336)放大2倍",
+    "old": "C33",
+    "note": ""
+  },
+  {
+    "id": "rw36",
+    "name": "玖辛奈-上身细节",
+    "type": "人物",
+    "path": "refs/rw/rw36-玖辛奈-上身细节.webp",
+    "source": "characters/kushina.jpg",
+    "cell": "上半身裁切(头至腰)",
+    "old": "C33",
+    "note": ""
+  },
+  {
+    "id": "rw37",
+    "name": "红-全身",
+    "type": "人物",
+    "path": "refs/rw/rw37-红-全身.webp",
+    "source": "characters/kurenai.jpg",
+    "cell": "整图",
+    "old": "C34",
+    "note": ""
+  },
+  {
+    "id": "rw38",
+    "name": "红-面部",
+    "type": "人物",
+    "path": "refs/rw/rw38-红-面部.webp",
+    "source": "characters/kurenai.jpg",
+    "cell": "头部裁切(334,34,483x483)放大2倍",
+    "old": "C34",
+    "note": ""
+  },
+  {
+    "id": "rw39",
+    "name": "红-上身细节",
+    "type": "人物",
+    "path": "refs/rw/rw39-红-上身细节.webp",
+    "source": "characters/kurenai.jpg",
+    "cell": "上半身裁切(头至腰)",
+    "old": "C34",
+    "note": ""
+  },
+  {
+    "id": "rw40",
+    "name": "静音-全身",
+    "type": "人物",
+    "path": "refs/rw/rw40-静音-全身.webp",
+    "source": "characters/shizune.jpg",
+    "cell": "整图",
+    "old": "C35",
+    "note": ""
+  },
+  {
+    "id": "rw41",
+    "name": "静音-面部",
+    "type": "人物",
+    "path": "refs/rw/rw41-静音-面部.webp",
+    "source": "characters/shizune.jpg",
+    "cell": "头部裁切(345,99,453x453)放大2倍",
+    "old": "C35",
+    "note": ""
+  },
+  {
+    "id": "rw42",
+    "name": "静音-上身细节",
+    "type": "人物",
+    "path": "refs/rw/rw42-静音-上身细节.webp",
+    "source": "characters/shizune.jpg",
+    "cell": "上半身裁切(头至腰)",
+    "old": "C35",
+    "note": ""
+  },
+  {
+    "id": "rw43",
+    "name": "紫苑-全身",
+    "type": "人物",
+    "path": "refs/rw/rw43-紫苑-全身.webp",
+    "source": "characters/shion.png",
+    "cell": "整图",
+    "old": "C36",
+    "note": ""
+  },
+  {
+    "id": "rw44",
+    "name": "紫苑-面部",
+    "type": "人物",
+    "path": "refs/rw/rw44-紫苑-面部.webp",
+    "source": "characters/shion.png",
+    "cell": "头部裁切(209,27,302x302)放大2倍",
+    "old": "C36",
+    "note": ""
+  },
+  {
+    "id": "rw45",
+    "name": "紫苑-上身细节",
+    "type": "人物",
+    "path": "refs/rw/rw45-紫苑-上身细节.webp",
+    "source": "characters/shion.png",
+    "cell": "上半身裁切(头至腰)",
+    "old": "C36",
+    "note": ""
+  },
+  {
+    "id": "rw46",
+    "name": "叶仓-全身",
+    "type": "人物",
+    "path": "refs/rw/rw46-叶仓-全身.webp",
+    "source": "characters/pakura.jpg",
+    "cell": "整图",
+    "old": "C37",
+    "note": ""
+  },
+  {
+    "id": "rw47",
+    "name": "叶仓-面部",
+    "type": "人物",
+    "path": "refs/rw/rw47-叶仓-面部.webp",
+    "source": "characters/pakura.jpg",
+    "cell": "头部裁切(216,39,336x336)放大2倍",
+    "old": "C37",
+    "note": ""
+  },
+  {
+    "id": "rw48",
+    "name": "叶仓-上身细节",
+    "type": "人物",
+    "path": "refs/rw/rw48-叶仓-上身细节.webp",
+    "source": "characters/pakura.jpg",
+    "cell": "上半身裁切(头至腰)",
+    "old": "C37",
+    "note": ""
+  },
+  {
+    "id": "rw49",
+    "name": "由木人-全身",
+    "type": "人物",
+    "path": "refs/rw/rw49-由木人-全身.webp",
+    "source": "characters/yugito.png",
+    "cell": "整图",
+    "old": "C38",
+    "note": "方图、人物占比小，面部裁图偏小"
+  },
+  {
+    "id": "rw50",
+    "name": "由木人-面部",
+    "type": "人物",
+    "path": "refs/rw/rw50-由木人-面部.webp",
+    "source": "characters/yugito.png",
+    "cell": "头部裁切(246,59,211x211)放大2倍",
+    "old": "C38",
+    "note": "方图、人物占比小，面部裁图偏小"
+  },
+  {
+    "id": "rw51",
+    "name": "由木人-上身细节",
+    "type": "人物",
+    "path": "refs/rw/rw51-由木人-上身细节.webp",
+    "source": "characters/yugito.png",
+    "cell": "上半身裁切(头至腰)",
+    "old": "C38",
+    "note": "方图、人物占比小，面部裁图偏小"
+  },
+  {
+    "id": "rw52",
+    "name": "黑土-全身",
+    "type": "人物",
+    "path": "refs/rw/rw52-黑土-全身.webp",
+    "source": "characters/kurotsuchi.png",
+    "cell": "整图",
+    "old": "C39",
+    "note": ""
+  },
+  {
+    "id": "rw53",
+    "name": "黑土-面部",
+    "type": "人物",
+    "path": "refs/rw/rw53-黑土-面部.webp",
+    "source": "characters/kurotsuchi.png",
+    "cell": "头部裁切(248,36,336x336)放大2倍",
+    "old": "C39",
+    "note": ""
+  },
+  {
+    "id": "rw54",
+    "name": "黑土-上身细节",
+    "type": "人物",
+    "path": "refs/rw/rw54-黑土-上身细节.webp",
+    "source": "characters/kurotsuchi.png",
+    "cell": "上半身裁切(头至腰)",
+    "old": "C39",
+    "note": ""
+  },
+  {
+    "id": "rw55",
+    "name": "萨拉-全身",
+    "type": "人物",
+    "path": "refs/rw/rw55-萨拉-全身.webp",
+    "source": "characters/sara.jpg",
+    "cell": "整图",
+    "old": "C40",
+    "note": "源图仅385px宽，面部裁图偏小"
+  },
+  {
+    "id": "rw56",
+    "name": "萨拉-面部",
+    "type": "人物",
+    "path": "refs/rw/rw56-萨拉-面部.webp",
+    "source": "characters/sara.jpg",
+    "cell": "头部裁切(81,57,161x161)放大2倍",
+    "old": "C40",
+    "note": "源图仅385px宽，面部裁图偏小"
+  },
+  {
+    "id": "rw57",
+    "name": "萨拉-上身细节",
+    "type": "人物",
+    "path": "refs/rw/rw57-萨拉-上身细节.webp",
+    "source": "characters/sara.jpg",
+    "cell": "上半身裁切(头至腰)",
+    "old": "C40",
+    "note": "源图仅385px宽，面部裁图偏小"
+  },
+  {
+    "id": "rw58",
+    "name": "风花小雪-全身",
+    "type": "人物",
+    "path": "refs/rw/rw58-风花小雪-全身.webp",
+    "source": "characters/koyuki.webp",
+    "cell": "整图",
+    "old": "C41",
+    "note": "全身脚可见；分辨率偏低、非官方设定图，用户确认凑合用"
+  },
+  {
+    "id": "rw59",
+    "name": "风花小雪-面部",
+    "type": "人物",
+    "path": "refs/rw/rw59-风花小雪-面部.webp",
+    "source": "characters/koyuki.webp",
+    "cell": "头部裁切(224,0,544x544)放大2倍",
+    "old": "C41",
+    "note": "源图只有半身，无全身/身材图，缺全身参考"
+  },
+  {
+    "id": "rw60",
+    "name": "风花小雪-上身细节",
+    "type": "人物",
+    "path": "refs/rw/rw60-风花小雪-上身细节.webp",
+    "source": "characters/koyuki.webp",
+    "cell": "上半身裁切(头至腰)",
+    "old": "C41",
+    "note": "源图只有半身，无全身/身材图，缺全身参考"
+  }
+]
