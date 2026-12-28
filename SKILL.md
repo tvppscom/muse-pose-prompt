@@ -45,3 +45,22 @@ python3 scripts/posebuild.py --character "纲手，五代火影时期，浅金�
 - 服装模板扩充到 30 种（2026-12-28）：新增比基尼及五色比基尼、校服、水手服、西装、西装套裙、职业装、女仆装、旗袍、汉服、运动装、瑜伽服、睡衣、婚纱、铠甲、披风。
 - 服装模板扩充到 49 种（2026-12-28 用户要求）。
 - 姿势55种、画风10种（2026-12-28）；姿势/服装/发型/画风全部配参考图存 images/（女性人物为雏田），共13张网格图。
+
+## 编号体系（2026-12-28 定，用户指令简写）
+用户说「技能编号 + C编号 + 人物名」即按表查文件生成，不凭记忆猜。
+技能：01 tvpps-ops（未公开）/ 02 seo-content（未公开）/ 03 vps-deal-review（未公开）/ 04 traffic-growth（未公开）/ 05 site-analytics（未公开）/ 06 pose-prompt https://github.com/tvppscom/muse-pose-prompt / 07 image-gen-guide https://github.com/tvppscom/muse-image-gen-guide / 08 x-reader https://github.com/tvppscom/muse-x-reader / 09 site-checker https://github.com/tvppscom/muse-site-checker / 10 rss-reader https://github.com/tvppscom/muse-rss-reader / 11 domain-checker https://github.com/tvppscom/muse-domain-checker / 12 page-reader https://github.com/tvppscom/muse-page-reader / 13 price-watch https://github.com/tvppscom/muse-price-watch / 14 rank-checker https://github.com/tvppscom/muse-rank-checker / 15 image-shrink https://github.com/tvppscom/muse-image-shrink
+参考图（文件在 pose-prompt/images/）：
+姿势 C01 pose-1-standing / C02 pose-2-float-sit / C03 pose-3-action / C04 pose-4-dynamic / C05 pose-5-extra / C06 pose-6-daily / C07 pose-7-action
+服装 C08 outfit-1 / C09 outfit-2 / C10 outfit-3 / C11 outfit-4 / C12 outfit-bikini-red / C13 outfit-bikini-pink / C14 outfit-bikini-red-2 / C15 bikini-white（用户满意款白色比基尼）/ C16 bikini-red大红 / C17 bikini-pink粉红 / C18 bikini-black黑 / C19 bikini-purple紫
+发型 C20 hairstyles；风格 C21 styles
+人物设定图（images/characters/，生成时作脸部参考）C22 纲手 tsunade / C23 雏田 hinata / C24 小樱 sakura / C25 井野 ino / C26 天天 tenten / C27 手鞠 temari / C28 小南 konan / C29 照美冥 mei / C30 萨姆伊 samui / C31 美琴 mikoto / C32 辉夜 kaguya / C33 玖辛奈 kushina / C34 红 kurenai / C35 静音 shizune / C36 紫苑 shion
+
+## 人物设定图规则（2026-12-28）
+- 画已知动漫人物必须带其动画设定图作参考（C22-C36），命令工具照长相/发型/身材画；只靠文字描述会画成不像的陌生人（萨姆伊、辉夜实测）。
+- 服装同理带参考图（如 C15），命令只换人物/姿势/颜色。
+
+## 连体变分体办法（2026-12-28 实测）
+只写「比基尼」常画成连体；直接写「分体/两件式」易被拦。稳妥说法：「白色泳装，上下分开的两件」+ 带满意款参考图（C15）。换色同理：带 C15 参考、只换颜色。
+
+## 交图前自检（2026-12-28 用户要求）
+交图前自己先看：脸像不像设定图、衣服是不是上下分开、脚是否可见、手脚有无明显错误、尺寸竖版统一。不合格自己重画；多次仍不像就明说工具画不准，不糊弄交图。
