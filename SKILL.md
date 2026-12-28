@@ -53,7 +53,7 @@ python3 scripts/posebuild.py --character "纲手，五代火影时期，浅金�
 姿势 C01 pose-1-standing / C02 pose-2-float-sit / C03 pose-3-action / C04 pose-4-dynamic / C05 pose-5-extra / C06 pose-6-daily / C07 pose-7-action
 服装 C08 outfit-1 / C09 outfit-2 / C10 outfit-3 / C11 outfit-4 / C12 outfit-bikini-red / C13 outfit-bikini-pink / C14 outfit-bikini-red-2 / C15 bikini-white（用户满意款白色比基尼）/ C16 bikini-red大红 / C17 bikini-pink粉红 / C18 bikini-black黑 / C19 bikini-purple紫
 发型 C20 hairstyles；风格 C21 styles
-人物设定图（images/characters/，生成时作脸部参考）C22 纲手 tsunade.jpg / C23 雏田 hinata.jpg / C24 小樱 sakura.jpg / C25 井野 ino.webp / C26 天天 tenten.jpg / C27 手鞠 temari.jpg / C28 小南 konan.jpg / C29 照美冥 mei.jpg / C30 萨姆伊 samui.webp / C31 美琴 mikoto.png / C32 辉夜 kaguya.webp / C33 玖辛奈 kushina.jpg / C34 红 kurenai.jpg / C35 静音 shizune.jpg / C36 紫苑 shion.png / C37 叶仓 pakura.jpg / C38 由木人 yugito.png / C39 黑土 kurotsuchi.png / C40 萨拉 sara.jpg / C41 风花小雪 koyuki.webp
+人物设定图（images/characters/，生成时作脸部参考）C22 纲手 tsunade.jpg / C23 雏田 hinata.jpg / C24 小樱 sakura.jpg / C25 井野 ino.webp / C26 天天 tenten.jpg / C27 手鞠 temari.jpg / C28 小南 konan.jpg / C29 照美冥 mei.jpg / C30 萨姆伊 samui.webp / C31 美琴 mikoto.webp / C32 辉夜 kaguya.webp / C33 玖辛奈 kushina.jpg / C34 红 kurenai.jpg / C35 静音 shizune.jpg / C36 紫苑 shion.png / C37 叶仓 pakura.jpg / C38 由木人 yugito.png / C39 黑土 kurotsuchi.png / C40 萨拉 sara.jpg / C41 风花小雪 koyuki.webp
 
 ## 人物设定图规则（2026-12-28）
 - 画已知动漫人物必须带其动画设定图作参考（C22-C41），命令工具照长相/发型/身材画；只靠文字描述会画成不像的陌生人（萨姆伊、辉夜实测）。
