@@ -17,3 +17,8 @@ python3 scripts/posebuild.py --character "纲手" --random
 在线工具箱：https://www.tvpps.com
 
 仓库地址：https://github.com/tvppscom/muse-pose-prompt
+
+## 2026-12-31 更新
+
+- 主手册瘦身、554张参考图索引更新、只用原话模式、A/B/C/D失败分类；历史与旧编号移到 references/历史与明细.md。
+- 新增离线自检：`python3 tests/test_offline.py`（不联网）。
