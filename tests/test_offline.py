@@ -14,11 +14,11 @@ def check_frontmatter():
 
 def main():
     check_frontmatter(); text=skill_text()
-    for phrase in ("只用原话模式","A 工具安全拦截","554张","双脚清楚可见"): assert phrase in text, phrase
+    for phrase in ("只用原话模式","A 工具安全拦截","566张","双脚清楚可见"): assert phrase in text, phrase
     refs=ROOT/"images/refs"
     if refs.exists():
         counts={d.name:len([p for p in d.iterdir() if p.is_file()]) for d in refs.iterdir() if d.is_dir()}
-        assert counts=={"bj":12,"bq":12,"fg":39,"fx":51,"fz":135,"jt":8,"rw":189,"zs":108}, counts
+        assert counts=={"bj":12,"bq":12,"fg":39,"fx":51,"fz":135,"jt":8,"rw":201,"zs":108}, counts
     out=subprocess.run([sys.executable,str(ROOT/"scripts/posebuild.py"),"--list"],text=True,capture_output=True)
     assert out.returncode==0 and out.stdout.strip()
     print("pose-prompt offline ok")

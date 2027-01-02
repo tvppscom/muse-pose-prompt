@@ -30,3 +30,7 @@ New to Muse? Redeem an invite code within 48 hours of joining (App: Settings > R
 
 - 主手册瘦身、554张参考图索引更新、只用原话模式、A/B/C/D失败分类；历史与旧编号移到 references/历史与明细.md。
 - 新增离线自检：`python3 tests/test_offline.py`（不联网）。
+
+## 2027-01-02 更新
+
+- 人物扩充原创26–29共4人12张（rw190–201，大屁股大奶子，避开已有原创01–25发色服装组合）；参考图共566张、人物67人（原创29人87张+动漫38人114张），索引同步更新。
